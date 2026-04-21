@@ -1,0 +1,2 @@
+# servidor
+Kraitos is fucking
